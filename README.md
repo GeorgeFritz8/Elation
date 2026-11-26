@@ -9,6 +9,40 @@ Week: 0
 Week 1:
 16-11-2026 Ma: Vandaag heb ik een concreet antwoord gekregen over de natuur van deze opdracht. We mogen zelf iets bedenken? Da's leuk! We hebben ook een lijstje gemaakt van wat wij moeten doen per week. Ik ga dit waarschijnlijk op Trello bijhouden.
 
-18-11-2026 Wo: Ik heb een crazy8 aan designs gemaakt voor mijn project. Helpt veel
+18-11-2026 Wo: Ik heb een crazy8 aan designs gemaakt voor mijn project.
 
 <image src="./readme-images/Crazy8.jpeg" alt="Crazy Eight" width="800">
+
+20-11-2026 Vr: Ik loop best achter op het hoofd project op dit punt, tijdens de les (en thuis) heb ik gewerkt aan drie concepten uit te werken. Ik zal volgende week vragen aan de docenten welke ik het beste kan aanpakken!
+
+<image src="./readme-images/DrieConcepten.jpeg" alt="Drie concepten voor website" width="800">
+
+Week 2:
+23-11-2026 Ma: Ik heb meegedaan aan de Bi Weekly Geek. Dit vondt ik een best leuke opdracht uiteindelijk en een goede "break" van het project.
+
+<image src="./readme-images/BiweeklyGeek1.jpeg" alt="Bi Weekly Geek Opdracht 1" width="800">
+<image src="./readme-images/BiweeklyGeek2.jpeg" alt="Bi Weekly Geek Opdracht 2" width="800">
+
+Vervolgens heb ik in de zelf werk tijd feedback aan de docenten gevraagd over mijn keuze in concepten (ik heb het zaklamp concept gekozen) en ben verder gaan kijken naar wat voor ingewikkeld script ik moet maken om het te laten werken. Ik vondt het belangrijker dat ik mijn research hier aan besteed zodat ik niet straks doodloop tegen een script wat te ingewikkeld is om te maken.
+
+<image src="./readme-images/WebsiteCodeNotes.jpeg" alt="De rundown van de code voor mijn website" width="800">
+
+24-11-2026 Di: Vandaag is het mij gelukt om in CodePen het zaklamp effect te maken en het aan mijn cursor te koppelen. Om dit te doen heb ik uiteindelijk wel een JS script gebruikt om de locatie van mijn cursor constant te bepalen, het is de enige manier hoe ik weet dat ik dat kan doen (ik heb dit eerder gedaan op mijn vorige opleiding). Later zal ik dit ook toepassen op mijn webpagina.
+
+<image src="./readme-images/ZaklampEffectStudie.png" alt="Zaklamp Codepen" width="800">
+
+25-11-2026 Wo: Vandaag hebben we een refresher over Gestalt gekregen. Iets waar ik inderdaad gebruik van ga maken op mijn website in de vorm van Good Figure/Proximity (plaatjes bij teksten). Ik was te druk bezig met vragen stellen aan de docent over mijn code en was niet helemaal aanwezig voor de "paas jou design aan je buurman" opdracht. Ik heb een beetje mee kunnen doen aan het einde maar niet genoeg om sterke feedback van te krijgen. Ik heb nu wel mijn kleurloos probleem opgelost met mijn zaklamp effect dus ik kan nu beter nadenken over goede kleurpaletten.
+
+<image src="./readme-images/ColorPalette.png" alt="Donkere palet" width="800">
+<image src="./readme-images/ColorPalette2.png" alt="Lichte palet" width="800">
+
+26-11-2026 Do: Vandaag heb ik extra hard gewerkt om updates te maken met mijn code. Ik heb veel van mijn practicum werk aan de kant gelegd zodat ik mijzelf beter hier op kon focusen en iets goeds kan inleveren voor vrijdag.
+
+Competenties Review:
+
+- Oriënteren en begrijpen: Ik heb veel tijd besteed aan research doen naar het maken van die zaklamp effect (bijv.: Sanne's versie nakijken in inspector https://codepen.io/shooft/live/BaqGLwM) maar niet even veel aandacht besteed aan de exacte content en hoe ik het erin wil zetten. Pas later deed ik dat. Het is een onorthodoxe manier om het te doen en dit heeft mij problemen gegeven. Maar ik ben wel blij dat ik het belangrijkste onderdeel van mijn website als eerste heb geresearched, zelfs al duurde het lang.
+- Verbeelden en conceptualiseren: Ik heb schetsen gemaakt voor mijn concept en hoe ik denk dat het qua code eruit zou zien en heb ook mijn beeld aangevult met de Miro notaties (https://miro.com/app/board/uXjVEPuW9bg=/?share_link_id=478609892762). Daarnaast zou ik sowieso wat meer kunnen laten zien van de exacte visuele opzet.
+- Prototypen en uitwerken: Ik merk dat ik weer vergeet belangrijke oude versies van mijn scripts en notities op te schrijven om te tonen hoe ik van punt A naar B ben gegaan maar het gaat wel wat beter. Je kan mijn eerste iteratie op het zaklamp effect zien en de verschillende schets concepten.
+- Evalueren: Ik zoek vaak naar feedback van elk van de docenten op het vakgebied waar ze het sterkste in staan om mij te helpen met het bepalen van de juiste richting binnen mijn project en volg hun advies zo goed ik kan. Ik leg mijn prioriteit op het maken van een project bij wat het onderwerp is en hou mij aan mijn eigen randvoorwaarden
+- Georganiseerd en professioneel ontwerpen: Ik denk dat ik hier veel moet verbeteren. Mijn werk ethiek ligt niet op de juiste plek, ik heb bijzondere keuzes gemaakt in prioriteiten voor het maken van mijn project en ik heb hier en daar practicum werk niet volledig afgemaakt of ingeleverd in mijn ReadMe. Ik weet dat ik niet goed ben in veranderingen en deze nieuwe leer ethiek, maar ik probeer mijn best om mijzelf erop aan te passen.
+- Persoonlijk en geëngageerd ontwerpen: Visual Effects is niet alleen iets waar ik eerder aan heb gewerkt op mijn vorige opleiding maar ook een passie. Ik doe mijn best om niet alleen de beste manieren van visual effects te vertonen op HTML/CSS/JS te laten zien maar specifiek de effecten die 'IK' leuk vindt. Alles wat op deze website is en zal toegevoegd worden komt van mij persoonlijk.
