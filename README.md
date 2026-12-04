@@ -6,7 +6,8 @@ Week: 0
 
 13-11-2026 Vr: Alhoewel nog ziek ben ik wel deze dag komen opdagen om de CSS les de doen. De opdrachtjes waren leuk en ik heb hier veel geleerd en goede hulp websites gevonden (https://developer.mozilla.org/en-US/) (https://www.w3schools.com/). Deze zal ik vaker gebruiken voor codeer assistentie.
 
-Week 1:
+## Week 1:
+
 16-11-2026 Ma: Vandaag heb ik een concreet antwoord gekregen over de natuur van deze opdracht. We mogen zelf iets bedenken? Da's leuk! We hebben ook een lijstje gemaakt van wat wij moeten doen per week. Ik ga dit waarschijnlijk op Trello bijhouden.
 
 18-11-2026 Wo: Ik heb een crazy8 aan designs gemaakt voor mijn project.
@@ -17,7 +18,8 @@ Week 1:
 
 <image src="./readme-images/DrieConcepten.jpeg" alt="Drie concepten voor website" width="800">
 
-Week 2:
+## Week 2:
+
 23-11-2026 Ma: Ik heb meegedaan aan de Bi Weekly Geek. Dit vondt ik een best leuke opdracht uiteindelijk en een goede "break" van het project.
 
 <image src="./readme-images/BiweeklyGeek1.jpeg" alt="Bi Weekly Geek Opdracht 1" width="800">
@@ -46,3 +48,13 @@ Competenties Review:
 - Evalueren: Ik zoek vaak naar feedback van elk van de docenten op het vakgebied waar ze het sterkste in staan om mij te helpen met het bepalen van de juiste richting binnen mijn project en volg hun advies zo goed ik kan. Ik leg mijn prioriteit op het maken van een project bij wat het onderwerp is en hou mij aan mijn eigen randvoorwaarden
 - Georganiseerd en professioneel ontwerpen: Ik denk dat ik hier veel moet verbeteren. Mijn werk ethiek ligt niet op de juiste plek, ik heb bijzondere keuzes gemaakt in prioriteiten voor het maken van mijn project en ik heb hier en daar practicum werk niet volledig afgemaakt of ingeleverd in mijn ReadMe. Ik weet dat ik niet goed ben in veranderingen en deze nieuwe leer ethiek, maar ik probeer mijn best om mijzelf erop aan te passen.
 - Persoonlijk en geëngageerd ontwerpen: Visual Effects is niet alleen iets waar ik eerder aan heb gewerkt op mijn vorige opleiding maar ook een passie. Ik doe mijn best om niet alleen de beste manieren van visual effects te vertonen op HTML/CSS/JS te laten zien maar specifiek de effecten die 'IK' leuk vindt. Alles wat op deze website is en zal toegevoegd worden komt van mij persoonlijk.
+
+## Week 3:
+
+30-11-2026 Ma: Vandaag was ik ziek
+
+1-12-2026 Di: Vandaag was ik ziek
+
+2-12-2026 Wo: Vandaag hebben wij geleerd over accesibility in meerdere vormen. Daaronder hebben wij een opdracht uitgevoerd over het gebruik van de "Verteller" in onze computer. Hier is mijn cheatsheet op het werken met gelimiteerde accesibility met de verteller.
+
+<image src="./readme-images/AccessCheatSheet.jpeg" alt="accesibility cheatsheet" width="800">
