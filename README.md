@@ -1,5 +1,7 @@
 _Kopieer en plak hier jouw README.md uit sprint 1._
-Week: 0
+
+## Week 0:
+
 9-11-2026 Ma: De eerste dag van dit project. Helaas had ik een best lastige November ziekte die er voor zorgde dat ik niet kon opdagen. Ik heb wel de stappen uitgevoerd die nodig waren om de website te linken en op te zetten zonder problemen.
 
 11-11-2026 Wo: De tweede dag was ik ook niet aanwezig en gebaseerd van wat ik heb gelezen en gehoort van medeleerlingen had ik gehoord dat ik alleen een soort schets les heb gemist. Dit nam een minder grote prioriteit dan het werkent te krijgen van mijn website dus dit zal ik later nog aanpassen.
@@ -49,6 +51,11 @@ Competenties Review:
 - Georganiseerd en professioneel ontwerpen: Ik denk dat ik hier veel moet verbeteren. Mijn werk ethiek ligt niet op de juiste plek, ik heb bijzondere keuzes gemaakt in prioriteiten voor het maken van mijn project en ik heb hier en daar practicum werk niet volledig afgemaakt of ingeleverd in mijn ReadMe. Ik weet dat ik niet goed ben in veranderingen en deze nieuwe leer ethiek, maar ik probeer mijn best om mijzelf erop aan te passen.
 - Persoonlijk en geëngageerd ontwerpen: Visual Effects is niet alleen iets waar ik eerder aan heb gewerkt op mijn vorige opleiding maar ook een passie. Ik doe mijn best om niet alleen de beste manieren van visual effects te vertonen op HTML/CSS/JS te laten zien maar specifiek de effecten die 'IK' leuk vindt. Alles wat op deze website is en zal toegevoegd worden komt van mij persoonlijk.
 
+27-11-2026 Vr: Vandaag naast de midterm hebben wij een retrospect gehad over hoe ons project is gegaan tot nu toe in de vorm van tekenen, we hebben ook geleerd over hoe wij het beste dit (en andere tekeningen gericht naar design) kunnen maken. Bijv: Hou het bij 2 kleuren max, Dikke lijnen voor onderedelen die veel aandacht nodig hebben en fineliner voor minder belangrijke onderdelen.
+<image src="./readme-images/Tekenen1" alt="Vogel scribbles en basisvorm tekeningen" width="800">
+<image src="./readme-images/Tekenen2" alt="Grafiek van hoe het project gaat (van slecht naar beter)" width="800">
+<image src="./readme-images/Tekenen3" alt="Metafoor tekening over hoe ik mij voel over het project (pak het rustig aan)" width="800">
+
 ## Week 3:
 
 30-11-2026 Ma: Vandaag was ik ziek
@@ -56,5 +63,15 @@ Competenties Review:
 1-12-2026 Di: Vandaag was ik ziek
 
 2-12-2026 Wo: Vandaag hebben wij geleerd over accesibility in meerdere vormen. Daaronder hebben wij een opdracht uitgevoerd over het gebruik van de "Verteller" in onze computer. Hier is mijn cheatsheet op het werken met gelimiteerde accesibility met de verteller.
-
 <image src="./readme-images/AccessCheatSheet.jpeg" alt="accesibility cheatsheet" width="800">
+
+4-12-2026 Vr: Vandaag heb ik met Sanne samen gezeten en gekeken naar hoe ik het beste mijn layout kan verbeteren. Hij heeft mij geleerd over een leuk trucje met Grids en collums
+
+## Week 4:
+
+7-12-2026 Ma: Vandaag hebben wij naast de Bi-weekly Geek (2) meer geleerd over accesibility en de regels/wetten die erachter zitten waar wij op moeten letten. Dingen zoals de European Accessibility Act (EAA) en de Web Content Accessibility Guidelines (WCAG) zijn hier enorm belangrijk. Ik en Samuel hebben elkaars websites met de WCAG checklist nagekeken en zijn erachter gekomen waar onze websites verbetering zou kunnen vinden. Ik heb ook geleerd over wat een skip-link is en welke dingen de tab-knop vermijden op websites (en dus ook mijn website).
+
+8-12-2026 Di: Vandaag heb ik geleerd hoe ik met @Keyframes moet werken in CSS om simpele (looping) animaties te kunnen maken. Dit heb ik toegepast op mijn gradient met de drie groene punten waar ik ze alle drie geanimeerd heb gemaakt zodat mijn zaklamp effect er beter uitziet. Ik heb deze website gebruikt om te leren over @Keyframes: https://www.w3schools.com/cssref/atrule_keyframes.php
+
+Sanne heeft mij ook het advies om vaker custom properties te gebruiken. Om een extra accesibility optie te maken heb ik een custom property gebruikt om een slider the maken voor het vormaat van mijn zaklamp gradient. Met de toevoeging van deze derde optie heb ik er ook voor gezorgd dat alles mooi in een dropdown menu is gestopt met een list.
+<image src="./readme-images/DropdownMenu.png" alt="Dropdown Menu" width="800">

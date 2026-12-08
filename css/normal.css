@@ -1,6 +1,12 @@
 /**************************
 * MARK: Fonts
 **************************/
+@font-face {
+  font-family: "Dot";
+  src: url(../fonts/Doto-Medium.ttf);
+  font-weight: 500;
+  font-style: normal;
+}
 
 @font-face {
   font-family: "Monster Rat";
@@ -15,6 +21,24 @@
 
 html {
   color-scheme: light dark;
+}
+
+h1 {
+  font-family: "Dot", system-ui;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 100px;
+  margin: 0;
+}
+
+h2 {
+  font-family: "Dot", system-ui;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
 }
 
 main {
@@ -104,9 +128,29 @@ section:nth-of-type(5) {
   grid-area: JouBeurt;
 }
 
-.element:nth-child(even) {
-  flex-direction: row-reverse;
+section:nth-of-type(1) p {
+  text-align: center;
 }
+
+section:nth-of-type(2) p {
+  text-align: left;
+}
+
+section:nth-of-type(3) p {
+  text-align: center;
+}
+
+section:nth-of-type(4) p {
+  text-align: right;
+}
+
+section:nth-of-type(5) p {
+  text-align: center;
+}
+
+/*.element:nth-child(even) {
+  flex-direction: row-reverse;
+}*/
 
 .element-text,
 .element-image {
@@ -175,23 +219,128 @@ html:has(input[value="zaklamp"]:checked) body::before {
     radial-gradient(circle at 80% 67%, rgb(44, 86, 44), transparent 30%),
     linear-gradient(135deg, rgb(0, 10, 26), rgb(0, 0, 35));
 
+  background-size:
+    110% 110%,
+    110% 110%,
+    110% 110%,
+    100% 100%;
+
+  background-position:
+    20% 80%,
+    60% 33%,
+    80% 67%,
+    center;
+
+  background-repeat: no-repeat;
   background-attachment: fixed;
 
-  /* background-blend-mode: multiply; */
+  animation: greenAmbient 20s ease-in-out infinite alternate;
+
+  /*background-blend-mode: multiply;*/
 
   mask: radial-gradient(
     circle at calc(var(--x) * 100%) calc(var(--y) * 100%),
-    transparent 15em,
-    rgb(0, 0, 0) 18em
+    transparent var(--radius, 15em),
+    rgb(0, 0, 0) calc(var(--radius, 15em) + 3em)
   );
+}
+
+@keyframes greenAmbient {
+  0% {
+    background-position:
+      0% 100%,
+      100% 0%,
+      50% 50%,
+      center;
+  }
+
+  25% {
+    background-position:
+      100% 50%,
+      50% 100%,
+      0% 0%,
+      center;
+  }
+
+  50% {
+    background-position:
+      50% 0%,
+      0% 50%,
+      100% 100%,
+      center;
+  }
+
+  75% {
+    background-position:
+      0% 50%,
+      100% 100%,
+      50% 0%,
+      center;
+  }
+
+  100% {
+    background-position:
+      100% 100%,
+      0% 0%,
+      100% 50%,
+      center;
+  }
 }
 
 /**************************
 * MARK: Header
 **************************/
 
-header {
-  align-content: center;
+.settings-menu {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 20;
+}
+
+.settings-menu summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 12px 18px;
+  background: #222;
+  color: white;
+  border-radius: 10px;
+  font-family: system-ui;
+}
+
+.settings-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.header-controls {
+  position: absolute;
+  left: 0;
+  top: 40px;
+
+  width: 260px;
+  padding: 20px;
+  margin: 0;
+
+  list-style: none;
+  background: #222;
+  color: white;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.header-controls li,
+.header-controls label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-controls input[type="range"] {
+  width: 100%;
+  cursor: pointer;
 }
 
 /**************************
@@ -199,6 +348,93 @@ header {
 **************************/
 
 footer {
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .form-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #cacaca;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    background: #474646;
+    font-family: inherit;
+    font-size: 15px;
+    color: #999;
+    outline: none;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease,
+      background 0.2s ease;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus {
+    border-color: #555;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.06);
+  }
+
+  .form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+  }
+
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: #999;
+  }
+
+  .submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #555;
+    color: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .submit-button:hover {
+    background: #2c562c;
+    transform: translateY(-2px);
+  }
+
+  .submit-button:active {
+    transform: translateY(0);
+  }
+
+  .submit-button:focus-visible {
+    outline: 3px solid #888;
+    outline-offset: 3px;
+  }
 }
 
 /**************************

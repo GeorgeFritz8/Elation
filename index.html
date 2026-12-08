@@ -18,11 +18,32 @@
   </head>
   <body>
     <header>
-      <h1>Digital garden van George Fritz</h1>
-      <label>
-        <input type="checkbox" value="grid" /> Geef de pagina meer karakter
-      </label>
-      <label> <input type="checkbox" value="zaklamp" /> Maak het donker!</label>
+      <h1>De kunst van VFX</h1>
+
+      <details class="settings-menu">
+        <summary>⚙ Instellingen</summary>
+
+        <ul class="header-controls">
+          <li>
+            <label>
+              <input type="checkbox" value="grid" />
+              Geef de pagina meer karakter
+            </label>
+          </li>
+
+          <li>
+            <label>
+              <input type="checkbox" value="zaklamp" />
+              Maak het donker!
+            </label>
+          </li>
+
+          <li>
+            <label for="radiusSlider">Flashlight size</label>
+            <input type="range" id="radiusSlider" min="5" max="40" value="15" />
+          </li>
+        </ul>
+      </details>
     </header>
     <main>
       <article class="element-container">
@@ -115,16 +136,54 @@
           <li><a href="https://github.com/account/repo">Learning Log</a></li>
         </ul>
       </nav>
-      <form action="https://api.web3forms.com/submit" method="POST">
+
+      <form
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        class="contact-form"
+      >
         <input
           type="hidden"
           name="access_key"
           value="081badc3-1a6b-4dc3-a556-ba0b6771844b"
         />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit</button>
+
+        <div class="form-group">
+          <label for="name">Jouw naam</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="John Doe"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Jouw email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="john@example.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Descriptie</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Zoek contact met mij!"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-button">
+          Stuur bericht <span aria-hidden="true">→</span>
+        </button>
       </form>
     </footer>
   </body>

@@ -25,12 +25,26 @@ fetch("https://digitaaltuintje.nl/webring.json")
       );
   });
 
+/**************************
+ * MARK: Muis Locatie
+ **************************/
+
 document.addEventListener("mousemove", (event) => {
   const x = event.clientX / window.innerWidth;
   const y = event.clientY / window.innerHeight;
 
   document.body.style.setProperty("--x", x);
   document.body.style.setProperty("--y", y);
+});
+
+/**************************
+ * MARK: Gradient Radius Slider
+ **************************/
+
+const radiusSlider = document.getElementById("radiusSlider");
+
+radiusSlider.addEventListener("input", function () {
+  document.documentElement.style.setProperty("--radius", this.value + "em");
 });
 
 /**
