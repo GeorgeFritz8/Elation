@@ -80,7 +80,7 @@ Sanne heeft mij ook het advies om vaker custom properties te gebruiken. Om een e
 
 9-12-2026 Wo: Vandaag hebben we grotendeels een paar leuke CSS trucjes geleerd van Sanne zoals
 
-- "<span><span/>" wat goed is als je bepaalde woorden binnen een tekst wil aanpassen (naar Engels bijv). Dit kan handig zijn voor mij omdat VFX veel Engelse woorden kan gebruiken
+- "span & span/" wat goed is als je bepaalde woorden binnen een tekst wil aanpassen (naar Engels bijv). Dit kan handig zijn voor mij omdat VFX veel Engelse woorden kan gebruiken
 - De Clamp functie om teksten goed te schalen met het formaat van jou tab/scherm. Dit moet ik zeker toepassen wanneer ik aan de slag ga met het fixen van mijn telefoon website variant (gebruik utopia.nl om exacte waardes te pakken)
 - en een beetje over knoppen voor onze forum
 
