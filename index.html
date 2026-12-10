@@ -18,9 +18,9 @@
   </head>
   <body>
     <header>
-      <h1>De kunst van VFX</h1>
+      <h1 class="gradient-text">De kunst van VFX</h1>
 
-      <details class="settings-menu">
+      <details class="settings-menu" open>
         <summary>⚙ Instellingen</summary>
 
         <ul class="header-controls">
@@ -39,8 +39,27 @@
           </li>
 
           <li>
-            <label for="radiusSlider">Flashlight size</label>
-            <input type="range" id="radiusSlider" min="5" max="40" value="15" />
+            <label for="radiusSlider">Zaklamp formaat</label>
+            <input
+              type="range"
+              id="radiusSlider"
+              min="5"
+              max="40"
+              value="15"
+              list="radius"
+            />
+
+            <datalist id="radius">
+              <option value="5">5</option>
+              <option value="10">10</option>
+              <option value="15">15</option>
+              <option value="20">20</option>
+              <option value="25">25</option>
+              <option value="30">30</option>
+              <option value="35">35</option>
+              <option value="40">40</option>
+              <option value="45">45</option>
+            </datalist>
           </li>
         </ul>
       </details>
@@ -109,7 +128,7 @@
               bedoelt voor VFX (Adobe After Effects).
             </p>
           </div>
-          <img src="./images/Blackhole.png" alt="Blackhole Effect" />
+          <img src="./images/Fireflies.gif" alt="Fireflies over water effect" />
         </section>
 
         <section class="element">
@@ -124,7 +143,7 @@
               kijk wat je kan maken!
             </p>
           </div>
-          <img src="./images/Blackhole.png" alt="Blackhole Effect" />
+          <img src="./images/CheeseFountain.gif" alt="Een kaas fontijn!" />
         </section>
       </article>
     </main>
@@ -154,7 +173,7 @@
             type="text"
             id="name"
             name="name"
-            placeholder="John Doe"
+            placeholder="Jan Jou"
             required
           />
         </div>
@@ -165,7 +184,7 @@
             type="email"
             id="email"
             name="email"
-            placeholder="john@example.com"
+            placeholder="jan@voorbeeld.com"
             required
           />
         </div>

@@ -19,6 +19,20 @@
 * MARK: Custom properties
 **************************/
 
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #00f5a0 0%,
+    #00d4ff 35%,
+    #8b5cf6 70%,
+    #d946ef 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
 html {
   color-scheme: light dark;
 }
@@ -447,22 +461,3 @@ main {
 /**************************
 * MARK: Section ...
 **************************/
-
-/*.container,
-section,
-header,
-footer {
-  display: flex;
-  flex-direction: column;
-}
-` h1,
-button {
-}*/
-
-/* .element {
-  scale: 0.5;
-
-  img {
-    rotate: 45deg;
-  }
-} */
